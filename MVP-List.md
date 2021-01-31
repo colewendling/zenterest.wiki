@@ -1,0 +1,37 @@
+# Summary
+
+Find your inspiration without the stress. Introducing Zenterest, a Pinterest inspired web application that allows users to share and save calming pins to categorized user zen boards.
+
+# MVP Timeline/Logistics
+
+# 1. Hosting on Heroku (02/02/2021)
+
+# 2. New account creation, login, and demo login (02/04/2021, 2 Days)
+
+* New users can create an account
+* Users can login/logout
+* Users can't use site features without logging in  (pinning content, creating boards, etc.)
+* Users can test the application through a demo login
+# 3. Boards and Pins (02/06/2021, 2 Days)
+
+* Users can create pins
+* Users can create boards
+* Users can view individual pins and boards containing multiple pins
+* Users can edit/delete their own pins and boards
+* Users can pin content to boards
+
+# 4. Profile (02/08/2021, 2 Days)
+
+* Users have a public profile page containing their boards, boards they are following, followers
+* Users can edit their boards
+# 5. Follows (02/10/2021, 2 Days)
+
+* Users can follow/unfollow other users
+* Users can follow/unfollow other boards from other users
+# 6. Homepage and Discovery  (02/12/2021, 2 Days)
+
+* A user's homepage displays pins from their followed boards/users
+# 7. A production README (02/17/2021, 5 Days)
+
+# 8. Bonus: pin tags, filters for Homepage feed, search
+
