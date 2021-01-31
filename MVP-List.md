@@ -1,4 +1,4 @@
-### # Summary
+## Summary
 
 Find your inspiration without the stress. Introducing Zenterest, a Pinterest inspired web application that allows users to share and save calming pins to categorized user zen boards.
 
@@ -28,7 +28,7 @@ Find your inspiration without the stress. Introducing Zenterest, a Pinterest ins
 
 * Users can follow/unfollow other users
 * Users can follow/unfollow other boards from other users
-# 6. Homepage and Discovery  (02/12/2021, 2 Days)
+### 6. Homepage and Discovery  (02/12/2021, 2 Days)
 
 * A user's homepage displays pins from their followed boards/users
 ### 7. A production README (02/17/2021, 5 Days)
