@@ -28,10 +28,10 @@ Find your inspiration without the stress. Introducing Zenterest, a Pinterest ins
 
 * Users can follow/unfollow other users
 * Users can follow/unfollow other boards from other users
-### 6. Homepage and Discovery  (02/19/2021 - 2 days)
+### 6. Discover feed on home page  (02/19/2021 - 2 days)
 
-* A user's homepage displays pins from their followed boards/users
+* A user's home page displays pins from their followed boards/users
 ### 7. A production README (02/24/2021 - 5 days)
 
-### 8. Bonus: pin tags, filters for Homepage feed, search
+### 8. Bonus: notifications, private boards, likes
 
