@@ -1,3 +1,5 @@
+# Postgres Database Schema
+/users
 |   |   |   |
 |---|---|---|
 |   |   |   |
