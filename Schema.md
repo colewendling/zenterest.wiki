@@ -47,7 +47,7 @@
 |-------------------	|-------------	|---------------------------	|
 | `id`              	| integer     	| not null, primary key     	|
 | `board_id`        	| string      	| not null, indexed, foreign key|
-| `pin_id`              | string      	| not null, indexed, foreign key                         	|
+| `pin_id`              | string      	| not null, indexed, foreign key|
 | `created_at`      	| datetime    	| not null                  	|
 | `updated_at`      	| datetime    	| not null                  	|
 * board_id references `boards`
