@@ -1,9 +1,9 @@
 # Postgres Database Schema
-_ users
-|   |   |   |
+* `users`
+| `column name`  | data type  |  details |
 |---|---|---|
-|   |   |   |
-|   |   |   |
+| id  |   |   |
+| email  |   |   |
 |   |   |   |
 |   |   |   |
 |   |   |   |
