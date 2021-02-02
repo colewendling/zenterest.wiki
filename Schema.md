@@ -1,5 +1,5 @@
 # Postgres Database Schema
-/users
+_users
 |   |   |   |
 |---|---|---|
 |   |   |   |
