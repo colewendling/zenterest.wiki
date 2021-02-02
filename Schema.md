@@ -18,12 +18,11 @@
 |column name    	|data type 	|details                 	|
 |-------------------	|-------------	|---------------------------	|
 | `id`              	| integer     	| not null, primary key     	|
-| `title`        	| string      	| not null, indexed     	|
-| `description`         | string      	|    	|
-| `password_digest` 	| string      	| not null                  	|
-| `session_token`   	| string      	| not null, indexed, unique 	|
+| `title`        	| string      	| not null, indexed, unique   	|
+| `description`         | string      	|                          	|
+| `creator_id ` 	| integer      	| not null, indexed, foreign key|
 | `created_at`      	| datetime    	| not null                  	|
 | `updated_at`      	| datetime    	| not null                  	|
-* index on `username, unique: true`
-* index on `email, unique: true`
-* index on `session_token, unique: true`
+* creator_id references `users`
+* index on `creator_id`
+* index on `title`
