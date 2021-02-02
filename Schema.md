@@ -26,3 +26,42 @@
 * creator_id references `users`
 * index on `creator_id`
 * index on `title`
+
+## `boards`
+
+|column name    	|data type 	|details                 	|
+|-------------------	|-------------	|---------------------------	|
+| `id`              	| integer     	| not null, primary key     	|
+| `title`        	| string      	| not null, indexed, unique   	|
+| `description`         | string      	|                          	|
+| `creator_id ` 	| integer      	| not null, indexed, foreign key|
+| `created_at`      	| datetime    	| not null                  	|
+| `updated_at`      	| datetime    	| not null                  	|
+* creator_id references `users`
+* index on `creator_id`
+* index on `title`
+
+## `board_pins`
+
+|column name    	|data type 	|details                 	|
+|-------------------	|-------------	|---------------------------	|
+| `id`              	| integer     	| not null, primary key     	|
+| `board_id`        	| string      	| not null, indexed, foreign key|
+| `pin_id`              | string      	| not null, indexed, foreign key                         	|
+| `created_at`      	| datetime    	| not null                  	|
+| `updated_at`      	| datetime    	| not null                  	|
+* board_id references `boards`
+* pin_id references `pins`
+* index on `[:board_id, :pin_id], unique: true`
+
+## `follows`
+
+|column name    	|data type 	|details                 	|
+|-------------------	|-------------	|---------------------------	|
+| `id`              	| integer     	| not null, primary key     	|
+| `follower_id`        	| integer      	| not null, indexed, foreign key|
+| `followed_id`         | integer     	| not null, indexed, foreign key                         	|
+| `created_at`      	| datetime    	| not null                  	|
+| `updated_at`      	| datetime    	| not null                  	|
+* follower_id references `users`
+* followed_id references `users`
