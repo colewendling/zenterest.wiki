@@ -42,7 +42,7 @@
       },
       8: {
         id: 8,
-        title: “National Parks”,
+        title: “national parks”,
         description: "",
         creatorId: 2,
         boardPinIds: [3, 5, 28, 40]
