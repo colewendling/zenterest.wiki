@@ -36,7 +36,7 @@
       3: {
         id: 3,
         title: “dutch oil paintings”,
-        description: “dutch golden age - 1568–1648”,
+        description: “dutch golden age from 1568 to 1648”,
         creatorId: 1,
         boardPinIds: [6, 8, 9, 11]
       },
