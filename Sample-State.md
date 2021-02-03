@@ -56,8 +56,6 @@
     pinForm: ["Title/Image url cannot be blank"],
     boardForm: [“Board name cannot be blank”]
   },
-  session: {
-    currentUser: 25
-  }
+  session: { currentUser: 25 }
 }
 ```
