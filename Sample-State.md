@@ -4,11 +4,11 @@
     users: {
       1: {
         id: 1,
-        username: “zenpainter”,
+        username: “zenpainter”
       },
       2: {
         id: 2,
-        username: “zenenthusiast”,
+        username: “zenenthusiast”
       },
     },
     pins: {
@@ -31,15 +31,15 @@
         id: 3,
         title: “dutch oil paintings”,
         description: “dutch golden age, 1568 to 1648”,
-        creatorId: 1,
+        creatorId: 1
       },
       8: {
         id: 8,
         title: “national parks”,
         description: "",
-        creatorId: 2,
+        creatorId: 2
       }
-    },
+    }
   },
   ui: {
     loading: true/false,
