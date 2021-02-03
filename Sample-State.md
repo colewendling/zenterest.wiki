@@ -16,12 +16,14 @@
         id: 8,
         title: “the goldfinch”,
         description: “c.1654, carel fabritius, oil on canvas”,
+        imgUrl: "https://upload.wikimedia.org/wikipedia/commons/6/64/Fabritius-vink.jpg",
         creatorId: 1
       },
       22: {
         id: 22,
         title: “sunset at glacier national park”,
         description: "",
+        imgUrl: "https://www.austinadventures.com/wp-content/uploads/2019/03/1-opt.jpg",
         creatorId: 2
       },
     boards: {
