@@ -23,20 +23,20 @@
       8: {
         id: 8,
         title: “the goldfinch”,
-        description: “c.1654, Carel Fabritius, Oil on Canvas”,
+        description: “c.1654, carel fabritius, oil on canvas”,
         creatorId: 1
       },
       22: {
         id: 22,
-        title: “Sunset at Glacier National Park”,
+        title: “sunset at glacier national park”,
         description: "",
         creatorId: 2
       },
     boards: {
       3: {
         id: 3,
-        title: “Dutch Oil Paintings”,
-        description: “Dutch Golden Age - 1568–1648”,
+        title: “dutch oil paintings”,
+        description: “dutch golden age - 1568–1648”,
         creatorId: 1,
         boardPinIds: [6, 8, 9, 11]
       },
@@ -53,7 +53,7 @@
   },
   errors: {
     login: [“Incorrect username/password combination"],
-    pinForm: ["Title cannont be blank", "Image url cannot be blank”],
+    pinForm: ["Title/Image url cannot be blank"],
     boardForm: [“Board name cannot be blank”]
   },
   session: {
