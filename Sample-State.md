@@ -22,7 +22,7 @@
     pins: {
       8: {
         id: 8,
-        title: “The Goldfinch”,
+        title: “the goldfinch”,
         description: “c.1654, Carel Fabritius, Oil on Canvas”,
         creatorId: 1
       },
