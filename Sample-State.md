@@ -9,7 +9,7 @@
       2: {
         id: 2,
         username: “zenenthusiast”
-      },
+      }
     },
     pins: {
       8: {
