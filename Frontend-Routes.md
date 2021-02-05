@@ -1,39 +1,29 @@
 + `/`
-+   `PinIndex` - user is loggedin
-+       `PinItems`
-+   `SessionForm` - user is loggedout
-
+  + `SessionForm` - user is loggedout
+  + `PinIndex` - user is loggedin
+    + `PinItems`
 + `/login`
-+   `SessionForm`
-
+  + `SessionForm`
 + `/signup`
-+   `SessionForm`
-
+  + `SessionForm`
 + `/users/:userId`
-+   `Profile`
-+   `BoardIndex`
-+       `BoardIndexItems`
-
+  + `Profile`
++ `BoardIndex`
+  + `BoardIndexItems`
 + `/users/:userId/boards`
-+   `BoardIndex`
-+       `BoardIndexItems`
-
+  + `BoardIndex`
+    + `BoardIndexItems`
 + `/users/:userId/:boardId`
-+   `PinIndex`
-+       `PinIndexItems`
-
+  + `PinIndex`
+    + `PinIndexItems`
 + `/board/:boardId`
-+   `BoardShow`
-
+  + `BoardShow`
 + `/board/new`
-+   `BoardForm`
-
+  + `BoardForm`
 + `/users/:userId/pins`
-+   `PinIndex`
-+       `PinIndexItems`
-
+  + `PinIndex`
+    + `PinIndexItems`
 + `/pin/:pinId`
-+   `PinShow`
-
+  + `PinShow`
 + `/pin/new`
-+   `PinForm`
+  + `PinForm`  
