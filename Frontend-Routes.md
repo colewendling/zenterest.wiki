@@ -9,11 +9,9 @@
 * **`/signup`**
   + `SessionForm`
 
-* **`/users/:userId`**
-  + `Profile`
-
-* **`BoardIndex`**
-  + `BoardIndexItems`
+* **`/users/:userId`** (User Profile)
+  + `BoardIndex`
+    + `BoardIndexItems`
 
 * **`/users/:userId/boards`**
   + `BoardIndex`
