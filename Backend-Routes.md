@@ -5,6 +5,9 @@
 * `GET /api/users` - users index
 * `GET /api/users/:id` - show user's profile
 * `POST /api/users` - create user
+### `follows`
+* `POST /api/follows` - create follow
+* `DELETE /api/follows` - destroy follow
 ### `session`
 * `POST /api/session` - log in
 * `DELETE /api/session` - log out
