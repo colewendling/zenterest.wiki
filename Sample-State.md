@@ -5,10 +5,14 @@
       1: {
         id: 1,
         username: “zenpainter”
+        followedBoardsIds: [4, 3],
+        followedUserIds: [1, 2, 8]
       },
       2: {
         id: 2,
         username: “zenenthusiast”
+        followedBoardsIds: [1],
+        followedUserIds: [3, 9, 10, 12]
       }
     },
     pins: {
@@ -32,12 +36,14 @@
         title: “dutch oil paintings”,
         description: “dutch golden age, 1568 to 1648”,
         creatorId: 1
+        boardPinIds: [4, 8, 9, 12]
       },
       8: {
         id: 8,
         title: “national parks”,
         description: "",
         creatorId: 2
+        boardPinIds: [2, 6, 20, 26]
       }
     }
   },
