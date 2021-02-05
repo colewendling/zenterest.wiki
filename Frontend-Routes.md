@@ -17,14 +17,14 @@
   + `BoardIndex`
     + `BoardIndexItems`
 
-* **`/board/:boardId`**
+* **`/boards/:boardId`**
   + `BoardShow`
 
-* **`/board/new`**
+* **`/boards/new`**
   + `BoardForm`
 
-* **`/pin/:pinId`**
+* **`/pins/:pinId`**
   + `PinShow`
 
-* **`/pin/new`**
+* **`/pins/new`**
   + `PinForm`  
