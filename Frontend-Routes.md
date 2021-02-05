@@ -19,19 +19,11 @@
   + `BoardIndex`
     + `BoardIndexItems`
 
-* **`/users/:userId/:boardId`**
-  + `PinIndex`
-    + `PinIndexItems`
-
 * **`/board/:boardId`**
   + `BoardShow`
 
 * **`/board/new`**
   + `BoardForm`
-
-* **`/users/:userId/pins`**
-  + `PinIndex`
-    + `PinIndexItems`
 
 * **`/pin/:pinId`**
   + `PinShow`
