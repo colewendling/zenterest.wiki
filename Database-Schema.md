@@ -38,7 +38,7 @@
 | `created_at`      	| datetime    	| not null                  	|
 | `updated_at`      	| datetime    	| not null                  	|
 * creator_id references `users`
-* index on `creator_id`
+* index on `user_id`
 * index on `title`
 
 ### `board_pins`
