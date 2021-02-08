@@ -11,7 +11,7 @@
   + `Landing Page`
   + `SessionForm`
 
-* `/username/:boards`
+* `/username/boards`
   + `Profile`
   + `BoardIndex`
   + `EditBoardForm`
@@ -20,6 +20,9 @@
   + `BoardShow`
 
 * `/username/pins`
+  + `PinIndex`
+
+* `/username/pin_id`
   + `PinShow`
 
 * `/pins-new`
