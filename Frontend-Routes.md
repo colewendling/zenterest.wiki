@@ -1,7 +1,6 @@
-* **`/`**
-  + `SessionForm` - user is loggedout
-  + `PinIndex` - user is loggedin
-    + `PinItems`
+* **`/`** - (`Home page`, `Sign In`, `Sign Up`, `Feed`)
+  + `Landing Page`
+  + `SessionForm`
 
 * **`/login`**
   + `SessionForm`
