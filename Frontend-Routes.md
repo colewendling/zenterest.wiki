@@ -1,29 +1,29 @@
+## Components:
+
+* Root
+  + App
+  + NavBar
+  + Main Component
+
+## Routes:
+
 * **`/`** - (`Home page`, `Sign In`, `Sign Up`, `Feed`)
   + `Landing Page`
   + `SessionForm`
 
-* **`/login`**
-  + `SessionForm`
-
-* **`/signup`**
-  + `SessionForm`
-
-* **`/users/:userId`** (User Profile)
+* **`/username/:boards`**
+  + `Profile`
   + `BoardIndex`
-    + `BoardIndexItems`
+  + `EditBoardForm`
 
-* **`/users/:userId/boards`**
-  + `BoardIndex`
-    + `BoardIndexItems`
-
-* **`/boards/:boardId`**
+* **`/username/:board_id`**
   + `BoardShow`
 
-* **`/boards/new`**
-  + `BoardForm`
-
-* **`/pins/:pinId`**
+* **`/username/pins`**
   + `PinShow`
 
-* **`/pins/new`**
+* **`/pins-new`**
   + `PinForm`  
+
+* **`/settings`**
+  + `EditProfileForm`  
