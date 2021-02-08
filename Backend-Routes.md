@@ -1,20 +1,20 @@
 ## HTML
 * `GET / StaticPagesController#root`
 ## API Endpoints
-**`session`**
+#### `session`
 * `POST /api/session` - log in
 * `DELETE /api/session` - log out
-### `users`
+#### `users`
 * `GET /api/users/:user_id` - return specific user
 * `POST /api/users` - create user
 * `PATCH /api/users/:user_id` - edit user
-### `pins`
+#### `pins`
 * `GET /api/pins` - pins index
 * `GET /api/pins/:pin_id` - show pin
 * `POST /api/pins` - create pin
 * `PATCH /api/pins/:pin_id` - edit pin
 * `DELETE /api/pins/:pin_id` - delete pin
-### `boards`
+#### `boards`
 * `GET /api/boards/:board_id` - return specific board
 * `POST /api/boards` - create board
 * `PATCH /api/boards/:board_id` - edit board
