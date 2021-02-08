@@ -6,5 +6,5 @@ Welcome to the Zenterest wiki!
 * [MVP List](https://github.com/colewendling/zenterest/wiki/MVP-List)
 * [Sample State](https://github.com/colewendling/zenterest/wiki/Sample-State)
 * [Database Schema](https://github.com/colewendling/zenterest/wiki/Database-Schema)
-* [Frontend Routes](https://github.com/colewendling/zenterest/wiki/Frontend-Routes)
+* [Frontend Routes & Components](https://github.com/colewendling/zenterest/wiki/Frontend-Routes-&-Components)
 * [Backend Routes](https://github.com/colewendling/zenterest/wiki/Backend-Routes)
