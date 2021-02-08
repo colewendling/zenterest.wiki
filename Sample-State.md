@@ -23,7 +23,7 @@
       8: {
         id: 8,
         title: “the goldfinch”,
-        description: “c.1654, carel fabritius, oil on canvas”,
+        description: “carel fabritius, oil on canvas”,
         url: "https://upload.wikimedia.org/wikipedia/commons/6/64/Fabritius-vink.jpg",
         user_id: 1
       },
@@ -38,7 +38,7 @@
       3: {
         id: 3,
         title: “dutch oil paintings”,
-        description: “dutch golden age, 1568 to 1648”,
+        description: “paintings from the dutch golden age”,
         user_id: 1,
         pins: [4, 8, 9, 12]
       },
