@@ -14,16 +14,16 @@
 * `/users/:user_id`
   + `Profile`
   + `BoardIndex`
-     + `BoardIndexItems`
+      + `BoardIndexItems`
   + `EditBoardForm`
 
 * `/users/:user_id/:board_id`
   + `PinIndex`
-     +`PinIndexItems`
+      + `PinIndexItems`
 
 * `/users/:user_id/pins`
   + `PinIndex`
-     +`PinIndexItems`
+      + `PinIndexItems`
 
 * `/pin/pin_id`
   + `PinShow`
