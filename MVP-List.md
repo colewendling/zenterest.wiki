@@ -6,12 +6,12 @@ Find your inspiration without the stress. Introducing Zenterest, a Pinterest ins
 
 ### 1. Hosting on Heroku (02/09/2021 - 1 day)
 
-### 2. New account creation, login, and demo login (02/11/2021 - 2 days)
+### 2. New account creation, sign in, and demo sign in (02/11/2021 - 2 days)
 
 * New users can create an account
-* Users can login/logout
-* Users can't use site features without logging in  (pinning content, creating boards, etc.)
-* Users can test the application through a demo login
+* Users can sign in/sign out
+* Users can't use site features without signing in  (pinning content, creating boards, etc.)
+* Users can test the application through a demo sign in
 ### 3. Boards and Pins (02/15/2021 - 4 days)
 
 * Users can create pins
