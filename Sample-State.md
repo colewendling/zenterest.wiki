@@ -12,7 +12,7 @@
       },
       2: {
         id: 2,
-        username: “zenenthusiast”
+        username: “zenenthusiast”,
         createdPins: [2, 15, 32, 91],
         createdBoards: [10],
         followers: [1],
