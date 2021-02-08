@@ -1,6 +1,9 @@
 ## HTML
 * `GET / StaticPagesController#root`
 ## API Endpoints
+### `session`
+* `POST /api/session` - log in
+* `DELETE /api/session` - log out
 ### `users`
 * `GET /api/users` - users index
 * `GET /api/users/:id` - show user's profile
@@ -8,9 +11,6 @@
 ### `follows`
 * `POST /api/follows` - create follow
 * `DELETE /api/follows` - destroy follow
-### `session`
-* `POST /api/session` - log in
-* `DELETE /api/session` - log out
 ### `pins`
 * `GET /api/pins` - pins index
 * `GET /api/pins/:id` - show pin
