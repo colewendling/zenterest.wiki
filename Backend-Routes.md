@@ -5,21 +5,17 @@
 * `POST /api/session` - log in
 * `DELETE /api/session` - log out
 ### `users`
-* `GET /api/users` - users index
-* `GET /api/users/:id` - show user's profile
+* `GET /api/users/:user_id` - return specific user
 * `POST /api/users` - create user
-### `follows`
-* `POST /api/follows` - create follow
-* `DELETE /api/follows` - destroy follow
+* `PATCH /api/users/:user_id` - edit user
 ### `pins`
 * `GET /api/pins` - pins index
-* `GET /api/pins/:id` - show pin
+* `GET /api/pins/:pin_id` - show pin
 * `POST /api/pins` - create pin
-* `PATCH /api/pins/:id` - update pin
-* `DELETE /api/pins/:id` - delete pin
+* `PATCH /api/pins/:pin_id` - edit pin
+* `DELETE /api/pins/:pin_id` - delete pin
 ### `boards`
-* `GET /api/boards` - board index
-* `GET /api/boards/:id` - show board
+* `GET /api/boards/:board_id` - return specific board
 * `POST /api/boards` - create board
-* `PATCH /api/boards/:id` - update board
-* `DELETE /api/boards/:id` - delete board
+* `PATCH /api/boards/:board_id` - edit board
+* `DELETE /api/boards/:board_id` - delete board
