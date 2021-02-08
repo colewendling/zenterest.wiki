@@ -11,18 +11,21 @@
   + `Landing Page`
   + `SessionForm`
 
-* `/username/boards`
+* `/users/:user_id`
   + `Profile`
   + `BoardIndex`
+     + `BoardIndexItems`
   + `EditBoardForm`
 
-* `/username/:board_id`
-  + `BoardShow`
-
-* `/username/pins`
+* `/users/:user_id/:board_id`
   + `PinIndex`
+     +`PinIndexItems`
 
-* `/username/pin_id`
+* `/users/:user_id/pins`
+  + `PinIndex`
+     +`PinIndexItems`
+
+* `/pin/pin_id`
   + `PinShow`
 
 * `/pins-new`
