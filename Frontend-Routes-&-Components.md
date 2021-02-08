@@ -1,6 +1,6 @@
 #### Components:
 
-* Root
+* `Root`
   + `App`
   + `NavBar`
   + `Main Component`
