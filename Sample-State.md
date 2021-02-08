@@ -38,7 +38,7 @@
       3: {
         id: 3,
         title: “dutch oil paintings”,
-        description: “dutch golden age - seventeenth century”,
+        description: “dutch golden age - early seventeenth century”,
         user_id: 1,
         pins: [4, 8, 9, 12]
       },
