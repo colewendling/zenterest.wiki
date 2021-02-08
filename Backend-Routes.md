@@ -2,8 +2,8 @@
 * `GET / StaticPagesController#root`
 ## API Endpoints
 #### `session`
-* `POST /api/session` - log in
-* `DELETE /api/session` - log out
+* `POST /api/session` - sign in
+* `DELETE /api/session` - sign out
 #### `users`
 * `GET /api/users/:user_id` - return specific user
 * `POST /api/users` - create user
