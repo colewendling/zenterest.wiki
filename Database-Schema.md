@@ -1,4 +1,4 @@
-## `users`
+### `users`
 
 |column name    	|data type 	|details                 	|
 |-------------------	|-------------	|---------------------------	|
@@ -11,7 +11,7 @@
 * index on `email, unique: true`
 * index on `session_token, unique: true`
 
-## `pins`
+### `pins`
 
 |column name    	|data type 	|details                 	|
 |-------------------	|-------------	|---------------------------	|
@@ -27,7 +27,7 @@
 * index on `user_id`
 * index on `title`
 
-## `boards`
+### `boards`
 
 |column name    	|data type 	|details                 	|
 |-------------------	|-------------	|---------------------------	|
@@ -41,7 +41,7 @@
 * index on `creator_id`
 * index on `title`
 
-## `board_pins`
+### `board_pins`
 
 |column name    	|data type 	|details                 	|
 |-------------------	|-------------	|---------------------------	|
@@ -54,7 +54,7 @@
 * pin_id references `pins`
 * index on `[:board_id, :pin_id], unique: true`
 
-## `follows`
+### `follows`
 
 |column name    	|data type 	|details                 	|
 |-------------------	|-------------	|---------------------------	|
