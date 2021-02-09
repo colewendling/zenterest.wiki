@@ -30,6 +30,3 @@
 
 * `/pins-new`
   + `PinForm`  
-
-* `/settings`
-  + `EditProfileForm`  
