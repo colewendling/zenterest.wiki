@@ -8,3 +8,4 @@ Welcome to the Zenterest wiki!
 * [Database Schema](https://github.com/colewendling/zenterest/wiki/Database-Schema)
 * [Frontend Routes & Components](https://github.com/colewendling/zenterest/wiki/Frontend-Routes-&-Components)
 * [Backend Routes](https://github.com/colewendling/zenterest/wiki/Backend-Routes)
+* [Zenterest Diagram](https://github.com/colewendling/zenterest/wiki/Zenterest-Diagram)
