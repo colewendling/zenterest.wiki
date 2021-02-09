@@ -21,6 +21,9 @@
   + `PinIndex`
       + `PinIndexItems`
 
+* `/boards-new`
+  + `BoardForm`  
+
 * `/users/:user_id/pins`
   + `PinIndex`
       + `PinIndexItems`
