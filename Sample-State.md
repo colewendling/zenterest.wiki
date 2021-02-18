@@ -4,19 +4,13 @@
     users: {
       1: {
         id: 1,
-        username: “zenpainter”,
-        createdPins: [1, 8, 16],
-        createdBoards: [11, 19],
-        followers: [4, 3],
-        followed: [1, 2, 8]
+        username: “zen”,
+        email: "zen@zenterest.net"
       },
       2: {
         id: 2,
-        username: “zenenthusiast”,
-        createdPins: [2, 15, 32, 91],
-        createdBoards: [10],
-        followers: [1],
-        followed: [3, 9, 10, 12]
+        username: “zenpainter”,
+        email: "paintandpins@zenterest.net"
       }
     },
     pins: {
@@ -25,30 +19,40 @@
         title: “the goldfinch”,
         description: “carel fabritius, oil on canvas”,
         url: "https://upload.wikimedia.org/wikipedia/commons/6/64/Fabritius-vink.jpg",
-        user_id: 1
+        authorId: 1
       },
       22: {
         id: 22,
         title: “sunset at glacier national park”,
         description: "",
         url: "https://www.austinadventures.com/wp-content/uploads/2019/03/1-opt.jpg",
-        user_id: 2
+        authorId: 2
       },
     boards: {
       3: {
         id: 3,
         title: “dutch oil paintings”,
         description: “dutch golden age - early seventeenth century”,
-        user_id: 1,
-        pins: [4, 8, 9, 12]
+        authorId: 1
       },
       8: {
         id: 8,
         title: “national parks”,
         description: "",
-        user_id: 2,
-        pins: [2, 6, 20, 26]
+        authorId: 2
       }
+    }
+  },
+  boardPins: {
+    1: {
+      id: 1,
+      pinId: 7,
+      boardId: 3
+    },
+    4: {
+      id: 4,
+      pinId: 2,
+      boardId: 8
     }
   },
   ui: {
