@@ -1,1 +1,1 @@
-![](https://github.com/colewendling/zenterest/blob/main/diagram.png)
+![](https://github.com/colewendling/zenterest/app/assets/images/diagram.png)
