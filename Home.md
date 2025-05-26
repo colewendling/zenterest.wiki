@@ -2,7 +2,6 @@ Welcome to the Zenterest wiki!
 
 # Zenterest Design Documents
 
-* [Live Site](http://www.zenterest.net/)
 * [Home](https://github.com/colewendling/zenterest/wiki)
 * [MVP List](https://github.com/colewendling/zenterest/wiki/MVP-List)
 * [Sample State](https://github.com/colewendling/zenterest/wiki/Sample-State)
